@@ -24,5 +24,6 @@ The Boeing 737 Max incident serves as a critical reminder of the importance of h
 
 References
 
-[1] Boeing’s fatal flaw: A comprehensive report on the 737 MAX crisis. (n.d.). 
+[1] Boeing’s fatal flaw: A comprehensive report on the 737 MAX crisis. (n.d.).
+
 [2] Herkert, J., Borenstein, J., & Miller, K. (2020). The Boeing 737 MAX: Lessons for engineering ethics. Science and Engineering Ethics, 26, 2957–2974. https://doi.org/10.1007/s11948-020-00252-y

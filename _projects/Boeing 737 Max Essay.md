@@ -3,6 +3,7 @@ layout: Essay
 title: Boeing 737 MAX Incident
 description: Review of the Boeing 737 MAX Incident on the topic of ethical decision-making
 technologies: [Fluid Mechanics]
+image: 
 ---
 Overview of the Boeing 737 MAX Crisis
 

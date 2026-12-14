@@ -15,6 +15,11 @@ We looked at three main considerations when designing our blade: blade geometry,
 
 Once we had a preliminary design (Figure 1), we tested the feasibility with a MATLAB script. This script had the airfoil characteristics as a function of the length along the blade. We were able to use thin airfoil theory to calculate the lift and drag at each point of the blade, using the coefficients from airfoiltools. From this, we were able to calculate the torque along the blade. Finally, we approximated the blade as a rectangular beam in bending and calculated the maximum bending stress. We found that it was far lower than the maximum flexural stress, so our beam wouldn’t break. This validated our design, and we moved on to the CAD. 
 
+Figure 1
+
+<img src="{{ '/assets/images/Screenshot%202026-12-14%20114810.png' | relative_url }}"
+     alt="Project image"
+     style="width: 500px; max-width: 100%;">
 
 Testing Summary:
 

@@ -15,7 +15,7 @@ We looked at three main considerations when designing our blade: blade geometry,
 Once we had a preliminary design (Figure 1), we tested the feasibility with a MATLAB script. This script had the airfoil characteristics as a function of the length along the blade. We were able to use thin airfoil theory to calculate the lift and drag at each point of the blade, using the coefficients from airfoiltools. From this, we were able to calculate the torque along the blade. Finally, we approximated the blade as a rectangular beam in bending and calculated the maximum bending stress. We found that it was far lower than the maximum flexural stress, so our beam wouldn’t break. This validated our design, and we moved on to the CAD. 
 
 Figure 1
-![Second project image]({{ '/assets/images/Screenshot%202026-12-14%20114819.png' | relative_url }})
+![Second project image]({{ '/assets/images/blade-graph.png' | relative_url }})
 Testing Summary:
 
 We tested our blades in the wind tunnel to obtain power curves for comparison with blade 7’s performance. We looked at 3 different frequencies, each corresponding to a different wind velocity in the wind tunnel: target operating speed (3.8 m/s), free-spin speed (4.8 m/s), and a low speed we did not design our blade for (1.8 m/s). We then plotted Power vs. Rotation Rate graphs for comparison with Blade 7 and found that our blade produced a maximum measured power of approximately 2 W at 5 m/s and 1.2 W at 4 m/s, compared to Blade 7’s maximum power output of approximately 0.38 W at 4.6 m/s. Despite operating at a lower wind speed of 4 m/s, our blade generated approximately 216% more power than Blade 7. 

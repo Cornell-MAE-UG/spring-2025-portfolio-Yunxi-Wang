@@ -17,7 +17,7 @@ Once we had a preliminary design (Figure 1), we tested the feasibility with a MA
 
 Figure 1
 
-<img src="{{ '/assets/images/Screenshot%202026-12-14%20114810.png' | relative_url }}"
+<img src="{{ '/assets/images/blade.png' | relative_url }}"
      alt="Project image"
      style="width: 500px; max-width: 100%;">
 

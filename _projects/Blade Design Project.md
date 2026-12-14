@@ -3,7 +3,7 @@ layout: project
 title: Blade Design Project
 description: Blade Design for Maximum Power Extraction in Constrained Wind Tunnel Operating Conditions
 
-image: /assets/images/Screenshot 2026-12-14 114810.png
+image: /assets/images/blade.png
 ---
 Project Overview: 
 
